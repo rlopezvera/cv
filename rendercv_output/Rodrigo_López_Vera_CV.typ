@@ -3,8 +3,8 @@
 
 #let name = "Rodrigo López Vera"
 #let locale-catalog-page-numbering-style = context { "Rodrigo López Vera - Page " + str(here().page()) + " of " + str(counter(page).final().first()) + "" }
-#let locale-catalog-last-updated-date-style = "Last updated in Dec 2025"
-#let locale-catalog-language = "en"
+#let locale-catalog-last-updated-date-style = "Last updated in Ene 2026"
+#let locale-catalog-language = "es"
 #let design-page-size = "us-letter"
 #let design-colors-text = rgb(0, 0, 0)
 #let design-colors-section-titles = rgb(0, 0, 0)
@@ -473,15 +473,15 @@
 
 
 
-== Summary
+== Resumen
 
 
 #one-col-entry(
-  content: [ML\/AI Engineer certified by MIT IDSS and MITx with +5 years of experience using machine learning in end-to-end projects for customer analysis, revenue optimization, product analysis, and experimentation. Full ownership: architecture, design, validation, deployment, and maintenance.]
+  content: [ML\/AI Engineer certificado por MIT IDSS e MITx con +5 años de experiencia usando machine learning en proyectos end‑to‑end de análisis de clientes, optimización de ingresos, análisis de productos y proyectos de experimentación. Ownership completo: arquitectura, diseño, validación, despliegue y mantenimiento.]
 )
 
 
-== Education
+== Educación
 
 
 // YES DATE, NO DEGREE
@@ -490,13 +490,13 @@
     #strong[MITx], Micromasters in Statistics and Data Science -- Remote
   ],
   right-content: [
-    Apr 2021 – Jan 2023
+    Abr 2021 – Ene 2023
   ],
 )
 #block(
   [
     #set par(spacing: 0pt)
-    #two-col(left-column-width: design-highlights-summary-left-margin, right-column-width: 1fr, left-content: [], right-content: [#v(design-highlights-top-margin);#align(left, [Completed 4 graduate-level courses: Machine Learning, Statistical Modelling, Probability Theory, Data Analysis with Python.])], column-gutter: 0cm)
+    #two-col(left-column-width: design-highlights-summary-left-margin, right-column-width: 1fr, left-content: [], right-content: [#v(design-highlights-top-margin);#align(left, [Completé 4 cursos de nivel posgrado: Machine Learning, Statistical Modelling, Probability Theory, Data Analysis with Python.])], column-gutter: 0cm)
   ],
   inset: (
     left: design-entries-left-and-right-margin,
@@ -508,16 +508,16 @@
 // YES DATE, NO DEGREE
 #two-col-entry(
   left-content: [
-    #strong[Pontificia Universidad Católica del Perú \(PUCP\)], Bachelor's Degree in Economics -- Lima, Peru
+    #strong[Pontificia Universidad Católica del Perú \(PUCP\)], Bachiller in Economía -- Lima, Perú
   ],
   right-content: [
-    Mar 2015 – Jan 2020
+    Mar 2015 – Ene 2020
   ],
 )
 #block(
   [
     #set par(spacing: 0pt)
-    #v(design-highlights-top-margin);#highlights([Second best thesis out of 72 students],)
+    #v(design-highlights-top-margin);#highlights([Segunda mejor tésis de 72 alumnos],)
   ],
   inset: (
     left: design-entries-left-and-right-margin,
@@ -527,12 +527,12 @@
 
 
 
-== Work Experience
+== Experiencia Laboral
 
 
 #two-col-entry(
   left-content: [
-    #strong[Deputy Manager | AI Engineer], Banco de Crédito del Perú \(BCP\) -- Lima, Peru
+    #strong[Sub Gerente | AI Engineer], Banco de Crédito del Perú \(BCP\) -- Lima, Perú
   ],
   right-content: [
     Jun 2025 – present
@@ -540,14 +540,14 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Developed the bank's first pro-code GenAI solution in Databricks.],[An agent with native Unity Catalog tools + memory management \(Context Offloading\) + planning system.],[Reduced pricing analysis by 97\% \(from 1-3 hours to '<'60 seconds\).],[Responsible for architecture, design, validation with end users, deployment, development, and maintenance.],[Participated in selection and hiring processes for analytics roles within the team.],)
+    #v(design-highlights-top-margin);#highlights([Desarrollé la primera solución GenAI pro-code del banco en Databricks.],[Un agente con herramientas nativas a Unity Catalog + gestión de memoria \(Context Offloading\) + sistema de planificación.],[Redujo análisis de pricing en un 97\% \(de 1‑3horas a '<'60 segundos.\)],[Encargado de la arquitectura, diseño, validación con usuarios finales, despliegue, desarrollo y mantenimiento.],[Participé en procesos de selección y contratación de roles de analytics para el equipo.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Assistant Deputy Manager | Analytics Engineer], Banco de Crédito del Perú \(BCP\) -- Lima, Peru
+    #strong[Sub Gerente Adjunto | Analytics Engineer], Banco de Crédito del Perú \(BCP\) -- Lima, Perú
   ],
   right-content: [
     May 2024 – Jun 2025
@@ -555,14 +555,14 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Identified pricing optimization opportunities for specific customers through data mining, clustering techniques, and outlier identification, generating +5 MM USD.],[Implemented data pipelines in Python and SQL processing millions of daily records for predictive credit risk analysis.],)
+    #v(design-highlights-top-margin);#highlights([Identifiqué oportunidades de optimización de precios en clientes específicos mediante minería de datos, técnicas de clustering e identificación de outliers, generando +5 MM USD.],[Implementé pipelines de datos en Python y SQL procesando millones de registros diarios para análisis predictivo de riesgo crediticio.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Senior Consultant | Machine Learning Engineer], Ernst & Young - Financial Services Office - CoE Pricing -- Lima, Peru
+    #strong[Consultor Senior |  Machine Learning Engineer], Ernst & Young - Financial Services Office - CoE Pricing -- Lima, Perú
   ],
   right-content: [
     Jul 2023 – May 2024
@@ -570,63 +570,63 @@
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Led the Data Analytics team \(3 people\) across 4 projects in 4 countries, including selection processes.],[Led recruitment and selection processes for Data Scientists and analysts for the Pricing CoE.],[Developed a Churn prediction model \(Random Forest, 84\% accuracy\) with Python and Scikit-Learn that enabled customer retention campaigns, reducing churn by 8\%.],[Developed an application using Docker, FastAPI, and Streamlit. This Machine Learning engineering exercise enables non-technical users to utilize models and analyses generated by the Data Science team.],)
+    #v(design-highlights-top-margin);#highlights([Lideré el equipo de Data Analytics \(3 personas\) en 4 proyectos en 4 países. Incluyendo procesos de selección],[Lideré en procesos de reclutamiento y selección de Data Scientists y analistas para el CoE de Pricing.],[Desarrollé un modelo de predicción de Churn \(Random Forest, 84 \% de precisión\) con Python y Scikit‑Learn que permitió la generación de campañas de retención de clientes, reduciendo el churn en un 8 \%.],[Desarrollé una aplicación utilizando Docker, FastAPI y Streamlit. Este ejercicio de ingeniería de Machine Learning permite a usuarios no técnicos utilizar los modelos y análisis generados por el equipo de Data Scientists.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Lead Consultant | Data Scientist], Ernst & Young - Financial Services Office - CoE Pricing -- Lima, Peru
+    #strong[Consultor Encargado |  Data Scientist], Ernst & Young - Financial Services Office - CoE Pricing -- Lima, Perú
   ],
   right-content: [
-    Aug 2022 – Jul 2023
+    Ago 2022 – Jul 2023
   ],
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Successfully adapted a Next Best Offer recommendation model from an academic paper to operational code, now part of EY's product line, generating projects worth +500K USD.],[Developed and implemented advanced pricing strategies \(elasticity estimation, XGBoost\), optimizing rates and generating revenue of +10 MM USD.],[Developed a market rate prediction tool in Python Big Data \(+300MM rows\) for 5 countries.],)
+    #v(design-highlights-top-margin);#highlights([Adapté exitosamente un modelo de recomendación Next Best Offer de un paper académico basado en a código operativo, ahora parte de la línea de productos de EY, generando proyectos por +500K USD.],[Desarrollé e implementé estrategias de pricing avanzadas \(estimación de elasticidad, XGBoost\), optimizando tasas y generando ingresos por +10 MM USD.],[Desarrollé una herramienta de predicción de tasas de mercado en Python Big Data \(+300MM filas\) para 5 países.],)
   ],
 )
 
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #strong[Consultant | Data Scientist], Ernst & Young - Financial Services Office - CoE Pricing -- Lima, Peru
+    #strong[Consultor |  Data Scientist], Ernst & Young - Financial Services Office - CoE Pricing -- Lima, Perú
   ],
   right-content: [
-    Aug 2021 – Aug 2022
+    Ago 2021 – Ago 2022
   ],
 )
 #one-col-entry(
   content: [
-    #v(design-highlights-top-margin);#highlights([Implemented clustering algorithms \(K-means, K-modes, DBSCAN, HDBSCAN\) on +2MM customers to identify customer niches to maximize revenue through more personalized sales.],[Developed 20+ PowerBI dashboards used by C-level executives for strategy generation.],)
+    #v(design-highlights-top-margin);#highlights([Implementé algoritmos de clustering \(K‑means, K‑modes, DBSCAN, HDBSCAN\) en +2MM clientes para identificar nichos de clientes para maximizar ingresos mediante venta más personalizada.],[Desarrollo de 20+ dashboards en PowerBI utilizados por ejecutivos C‑level para generación de estrategias.],)
   ],
 )
 
 
 
-== Skills
+== Capacidades
 
 
 #one-col-entry(
-  content: [#strong[ML\/AI and GenAI:] Python \(Scikit-Learn, Darts, XGBoost, MLFlow\), LLMs, Agentic AI, RAG Systems, Context Engineering]
+  content: [#strong[ML\/AI y GenAI:] Python \(Scikit‑Learn, Darts, XGBoost, MLFlow\), LLMs, Agentic AI, Sistemas RAG, Context Engineering]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Data Engineering:] Databricks, Unity Catalog, SQL, Pandas, Polars, NumPy, Big Data \(300MM+ records\)]
+  content: [#strong[Ingeniería de Datos:] Databricks, Unity Catalog, SQL, Pandas, Polars, NumPy, Big Data \(300MM+ registros\)]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Engineering and Deployment:] Python, SQL, Typescript, Docker, FastAPI, Flask, Streamlit, Git, CI\/CD, RESTful APIs, Cloud Technologies \(Azure, Databricks, GCP, Supabase\)]
+  content: [#strong[Ingeniería y Despliegue:] Python, SQL, Typescript, Docker, FastAPI, Flask, Streamlit, Git, CI\/CD, RESTful APIs, Tecnologías Cloud \(Azure, Databricks, GCP, Supabase\)]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Full Stack Development:] Typescript, React, NextJS, Google Calendar API \(SaaS booking platform in production, 5 users, \~1000 bookings\)]
+  content: [#strong[Desarrollo Full Stack:] Typescript, React, NextJS, Google Calendar API \(Saas de agendas en producción, 5 usuarios, \~1000 reservas\)]
 )
 #v(design-entries-vertical-space-between-entries)
 #one-col-entry(
-  content: [#strong[Languages:] Native Spanish, English C2-Proficient]
+  content: [#strong[Idiomas:] Español nativo, Inglés C2-Proficient]
 )
 
 
